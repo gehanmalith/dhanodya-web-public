@@ -24,7 +24,7 @@ const resources = {
       about: {
         title: 'ABOUT',
         description:
-          'Founded in 2015, Dhanodya began as a small technology consulting firm dedicated to helping local businesses improve their operations through digital tools. Over the years, the company expanded its services to include software development, cloud solutions, and data analytics. By 2020, Dhanodya had grown into a trusted partner for organizations across multiple industries, serving clients nationwide. Continuous investment in innovation, employee development, and customer satisfaction fueled its success. Today, Dhanodya is recognized for delivering reliable, customized technology solutions that help businesses increase efficiency, adapt to change, and achieve sustainable growth.',
+          'Founded in 2018, Dhanodya began as a small technology consulting firm dedicated to helping local businesses improve their operations through digital tools. Over the years, the company expanded its services to include software development, cloud solutions, and data analytics. By 2020, Dhanodya had grown into a trusted partner for organizations across multiple industries, serving clients nationwide. Continuous investment in innovation, employee development, and customer satisfaction fueled its success. Today, Dhanodya is recognized for delivering reliable, customized technology solutions that help businesses increase efficiency, adapt to change, and achieve sustainable growth.',
       },
       services: {
         title: 'SERVICES',
