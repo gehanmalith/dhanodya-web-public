@@ -8,9 +8,10 @@ import {
   FaArrowUp,
 } from "react-icons/fa";
 
-import "../footer.css";
+import "../css/Footer.css";
 
-function Footer() {
+
+function Footer(): React.JSX.Element {
   const { t } = useTranslation();
 
   return (
@@ -18,32 +19,32 @@ function Footer() {
       <div className="footer-container">
         {/* Brand */}
         <div className="footer-section">
-          <h2 className="footer-logo">{t('footer.brand')}</h2>
-          <p>{t('footer.tagline')}</p>
+          <h2 className="footer-logo">{t("footer.brand")}</h2>
+          <p>{t("footer.tagline")}</p>
         </div>
 
         {/* Navigation */}
         <div className="footer-section">
-          <h3>{t('footer.quickLinks')}</h3>
+          <h3>{t("footer.quickLinks")}</h3>
           <ul>
             <li>
               <Link to="headerbg" smooth duration={800}>
-                {t('nav.home')}
+                {t("nav.home")}
               </Link>
             </li>
             <li>
               <Link to="services" smooth duration={800}>
-                {t('nav.services')}
+                {t("nav.services")}
               </Link>
             </li>
             <li>
               <Link to="about-scroll" smooth duration={800}>
-                {t('nav.about')}
+                {t("nav.about")}
               </Link>
             </li>
             <li>
               <Link to="contact" smooth duration={800}>
-                {t('nav.contact')}
+                {t("nav.contact")}
               </Link>
             </li>
           </ul>
@@ -51,15 +52,15 @@ function Footer() {
 
         {/* Contact */}
         <div className="footer-section">
-          <h3>{t('footer.contact')}</h3>
-          <p>{t('footer.email')}</p>
-          <p>{t('footer.phone')}</p>
-          <p>{t('footer.location')}</p>
+          <h3>{t("footer.contact")}</h3>
+          <p>{t("footer.email")}</p>
+          <p>{t("footer.phone")}</p>
+          <p>{t("footer.location")}</p>
         </div>
 
         {/* Social */}
         <div className="footer-section">
-          <h3>{t('footer.followUs')}</h3>
+          <h3>{t("footer.followUs")}</h3>
 
           <div className="social-links">
             <a
@@ -99,7 +100,7 @@ function Footer() {
 
       {/* Bottom */}
       <div className="footer-bottom">
-        <p>{t('footer.copy', { year: new Date().getFullYear() })}</p>
+        <p>{t("footer.copy", { year: new Date().getFullYear() })}</p>
       </div>
 
       {/* Back To Top */}

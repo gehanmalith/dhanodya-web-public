@@ -1,15 +1,18 @@
+
+
+
 .footer {
   position: relative;
   background: linear-gradient(135deg, #0f172a, #1e293b);
   color: #fff;
-  padding-top: 80px;
-  margin-top: 80px;
+  padding-top: 40px;
+  margin-top: 0px;
 }
 
 .footer-container {
   max-width: 1200px;
   margin: auto;
-  padding: 0 24px 60px;
+  padding: 0 24px 20px;
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 40px;
@@ -20,6 +23,7 @@
   font-weight: 700;
   background: linear-gradient(90deg, #38bdf8, #818cf8);
   -webkit-background-clip: text;
+  background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 

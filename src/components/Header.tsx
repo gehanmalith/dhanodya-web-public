@@ -7,18 +7,22 @@ import "swiper/css/navigation";
 import "swiper/css/pagination";
 import "swiper/css/effect-fade";
 
-
 import image1 from "../img/image1.jpg";
 import image2 from "../img/image2.jpg";
 import image3 from "../img/image3.jpg";
-import image4 from "../img/image4.jpg";
 import image5 from "../img/image5.jpg";
 import image6 from "../img/image6.png";
 
-function Header() {
+interface Slide {
+  image: string;
+  title: string;
+  subtitle: string;
+}
+
+function Header(): React.JSX.Element {
   const { t } = useTranslation();
 
-  const slides = [
+  const slides: Slide[] = [
     {
       image: image1,
       title: t("header.title"),
@@ -51,7 +55,7 @@ function Header() {
       <Swiper
         modules={[Autoplay, Navigation, Pagination, EffectFade]}
         effect="fade"
-        loop={true}
+        loop
         navigation
         pagination={{ clickable: true }}
         autoplay={{
@@ -68,13 +72,21 @@ function Header() {
                 alt={slide.title}
                 className="slide-image"
               />
-              <div className="overlay"></div>
+
+              <div className="overlay" />
+
               <div className="hero-content">
                 <h1>{slide.title}</h1>
                 <p>{slide.subtitle}</p>
+
                 <div className="hero-buttons">
-                  <button className="btn">{t("header.signup")}</button>
-                  <button className="btn btn-outline">{t("header.login")}</button>
+                  <button className="btn">
+                    {t("header.signup")}
+                  </button>
+
+                  <button className="btn btn-outline">
+                    {t("header.login")}
+                  </button>
                 </div>
               </div>
             </div>
